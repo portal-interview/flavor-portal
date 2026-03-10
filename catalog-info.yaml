@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: flavor-portal
+  description: Main customer-facing web portal — the front door to Flavortown
+  annotations:
+    github.com/project-slug: portal-interview/flavor-portal
+    backstage.io/techdocs-ref: dir:.
+  links:
+    - url: https://github.com/portal-interview/flavor-portal
+      title: GitHub
+spec:
+  type: website
+  lifecycle: production
+  owner: group:portal-interview/team-triple-d
+  system: ordering-system
+  consumesApis:
+    - hot-sauce-gateway-api
+    - menu-api
