@@ -17,3 +17,4 @@ spec:
   consumesApis:
     - hot-sauce-gateway-api
     - menu-api
+    - loyalty-rewards-api
